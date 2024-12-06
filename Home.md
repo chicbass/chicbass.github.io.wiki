@@ -1,1 +1,2 @@
-Welcome to the chicbass.github.io wiki!
+각종 업무에 도움되는 내용들.   
+잊어버리지 말자
